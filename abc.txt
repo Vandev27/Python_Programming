@@ -1,0 +1,13 @@
+Variable : It can be hold the any type of data 
+         : Represent data on memory address 
+    
+Rules And Regulation for variable creation:
+1. Variable name should be lower case
+2. No space allowed between two charachters
+3. Start must be alphabets
+4. Variable name is user defined
+
+Syntax  : variable = data;
+Data : Number,String,Boolean etc..
+
+Operator : 

@@ -1,0 +1,5 @@
+print("Hello students, welcome to the first day of class!")
+print("Today we will be learning about Python programming")
+print("Hello students welcome to python traning")
+print("Today is a first day")
+print("learn python Basic ' Trtroduction' Hello Worldprogos...")
