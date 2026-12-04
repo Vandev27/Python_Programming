@@ -8,10 +8,11 @@ for i in range(size):
     ele = int(input("Enter the elements value: "))
     list_data.append(ele)
 
-for i in range(len(list_data)):
+for i in range(0,len(list_data)):
     unique = True
     for j in range(i+1,len(list_data)):
         if list_data[i] == list_data[j]:
+            del (list_data[j])
             unique = False
     if unique == True:
         print("Unique element is:",list_data[i])

@@ -7,16 +7,15 @@ b = 0
 while num!=0:
     digit = num%10
     count = count + 1
-    print(count)
     if count == 2:
         a = digit
+        print("a",a)
     if count == 4:
         b = digit
-num = num//10
+        print("b",b)
+    num = num//10
 
 if a<b:
     print("The lowest number is:",a)
 else:
     print("The lowest number is:",b)
-
-#Execute nahi ho paa raha hai
