@@ -25,12 +25,12 @@ print("Click 4 for divison")
 inp = int(input())
 
 if inp == 1:
-    print(add(x,y))
+    print("The addition is: ",add(x,y))
 elif inp == 2:
-    print(sub(x,y))
+    print("The subtraction is: ",sub(x,y))
 elif inp == 3:
-    print(mul(x,y))
+    print("The multiplication is: ",mul(x,y))
 elif inp == 4:
-    print(div(x,y))
+    print("The divison is: ",div(x,y))
 else:
     print("Ivalid Choice")
